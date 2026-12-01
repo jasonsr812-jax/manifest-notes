@@ -1,5 +1,5 @@
 /* FCUS Manifests service worker: keeps the app working with no signal. Bump VERSION when the app changes. */
-const VERSION='manifest-entry-v9';
+const VERSION='manifest-entry-v10';
 const SHELL=['./','index.html','manifest.webmanifest','libs/pdf.min.js','libs/pdf.worker.min.js','libs/pdf-lib.min.js',
   'favicon.ico','icons/icon-192.png','icons/icon-512.png','icons/maskable-512.png','icons/apple-touch-icon.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(VERSION).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()))});
